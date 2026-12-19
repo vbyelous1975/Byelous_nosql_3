@@ -20,6 +20,17 @@ Neo4j Browser: http://localhost:7474
 
 Для роботи використано набір даних MovieLens.
 
+Набір даних MovieLens 1M:
+https://grouplens.org/datasets/movielens/1m/
+
+Для відтворення результатів необхідно:
+
+1. Завантажити та розпакувати набір даних.
+2. Помістити файли movies.dat, ratings.datта users.dat у кореневу папку проєкту.
+3. Запустити python convert.py.
+4. Запустити docker compose up -d.
+5. Виконати запити з part2_load.cypherу Neo4j Browser.
+
 Файли DAT конвертовано у формат CSV за допомогою Python.
 
 Створено вузли User та Movie, а також зв'язки RATED.
